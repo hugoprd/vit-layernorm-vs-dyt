@@ -2,7 +2,6 @@ import sys
 import time
 import argparse
 import csv
-from datetime import datetime
 from pathlib import Path
 
 import torch
